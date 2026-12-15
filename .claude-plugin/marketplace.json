@@ -1,0 +1,14 @@
+{
+  "name": "career-bird",
+  "description": "Career Bird plugins",
+  "owner": {
+    "name": "Career Bird"
+  },
+  "plugins": [
+    {
+      "name": "career-bird",
+      "source": "./",
+      "description": "Connect Claude to Career Bird to manage employees, roles, skills, development plans, and learning."
+    }
+  ]
+}

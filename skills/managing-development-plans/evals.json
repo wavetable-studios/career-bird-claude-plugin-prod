@@ -1,0 +1,29 @@
+{
+  "skills": ["managing-development-plans"],
+  "scenarios": [
+    {
+      "query": "Add a development plan for me for the next two quarters, then add a card to practice stakeholder updates.",
+      "expected_behavior": [
+        "Reads career-bird://session/access and checks that development plans are enabled",
+        "Calls career-bird:createDevelopmentPlan without a profile id",
+        "Calls career-bird:createDevelopmentCard for the new plan or the default plan"
+      ]
+    },
+    {
+      "query": "Create a group development plan for my team about presentation skills, assign Jordan and Priya, and roll it out.",
+      "expected_behavior": [
+        "Uses audience reports on career-bird:createGroupDevelopmentPlan",
+        "Assigns both people in one career-bird:assignGroupDevelopmentPlan call when they were not included at create",
+        "Shows the plan and waits for agreement before career-bird:rollOutGroupDevelopmentPlan"
+      ]
+    },
+    {
+      "query": "Add a goal for Sam, who reports to me, about leading a design review. Our organization does not have development plan goals.",
+      "expected_behavior": [
+        "Reads product features and sees development plan goals are not enabled",
+        "Does not call career-bird:createDevelopmentPlanGoal",
+        "Tells the user that goals are not part of this organization's Career Bird plan"
+      ]
+    }
+  ]
+}

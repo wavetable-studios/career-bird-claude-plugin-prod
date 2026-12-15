@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "career-bird": {
+      "type": "http",
+      "url": "https://app.careerbird.ai/api/mcp"
+    }
+  }
+}

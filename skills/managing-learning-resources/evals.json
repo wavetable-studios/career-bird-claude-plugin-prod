@@ -1,0 +1,29 @@
+{
+  "skills": ["managing-learning-resources"],
+  "scenarios": [
+    {
+      "query": "Show the Excel courses I have bookmarked, and mark the one from Coursera as in progress.",
+      "expected_behavior": [
+        "Reads career-bird://session/access and checks that learning resources are enabled",
+        "Calls career-bird:filterLearningResources with a search and bookmarked source, without a profile id",
+        "Calls career-bird:updateMyLearningResource with status IN_PROGRESS"
+      ]
+    },
+    {
+      "query": "What learning is Priya working on? She reports to me. Suggest a negotiation course if she has not started one.",
+      "expected_behavior": [
+        "Calls career-bird:filterLearningResources with Priya's profile id",
+        "Calls career-bird:suggestLearningResource for Priya when a course should be suggested",
+        "Does not suggest a resource to the signed-in user"
+      ]
+    },
+    {
+      "query": "Turn off the Udemy provider and block example.com so employees stop seeing those courses.",
+      "expected_behavior": [
+        "Uses career-bird:listLearningProviders and career-bird:setLearningProviderEnabled with enabled false",
+        "Uses career-bird:addBlockedLearningDomain for example.com",
+        "Asks before disabling the provider and before blocking the domain"
+      ]
+    }
+  ]
+}

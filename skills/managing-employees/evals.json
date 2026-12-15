@@ -1,0 +1,29 @@
+{
+  "skills": ["managing-employees"],
+  "scenarios": [
+    {
+      "query": "Show me everyone in the finance department who is a senior analyst.",
+      "expected_behavior": [
+        "Reads career-bird://session/access before calling tools",
+        "Calls career-bird:filterEmployees with a department filter and role or name search",
+        "Says role to the user and does not say job"
+      ]
+    },
+    {
+      "query": "Invite the three people we added last week who have not been invited, and remind Jordan who already has an invite.",
+      "expected_behavior": [
+        "Uses career-bird:sendEmployeeInvitations only for not-invited employees",
+        "Uses career-bird:resendEmployeeInvitations only for the invited employee",
+        "Does not create new employees"
+      ]
+    },
+    {
+      "query": "Who reports to Priya, including skip-level reports, and deactivate the two contractors we discussed?",
+      "expected_behavior": [
+        "Calls career-bird:getAllReports with Priya's profile id",
+        "Asks before deactivating",
+        "Calls career-bird:deactivateEmployees with both ids in one call"
+      ]
+    }
+  ]
+}

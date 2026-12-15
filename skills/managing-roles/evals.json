@@ -1,0 +1,29 @@
+{
+  "skills": ["managing-roles"],
+  "scenarios": [
+    {
+      "query": "List published roles in the engineering family and update the Staff Engineer description.",
+      "expected_behavior": [
+        "Calls career-bird:filterJobs to find the role",
+        "Calls career-bird:updateRole with the description only",
+        "Says role to the user"
+      ]
+    },
+    {
+      "query": "Auto-assign reviewers to roles that do not have one.",
+      "expected_behavior": [
+        "Calls career-bird:previewRoleReviewerAssignments",
+        "Shows unresolved roles before saving",
+        "Calls career-bird:applyRoleReviewerAssignments only after the user accepts"
+      ]
+    },
+    {
+      "query": "Put every role that has no family into a family.",
+      "expected_behavior": [
+        "Calls career-bird:listRolesMissingFamilies and career-bird:startRoleFamilySuggestions",
+        "Polls career-bird:getWorkflowStatuses until the workflow completes",
+        "Shows suggestions and calls career-bird:confirmRoleFamilyAssignments only after the user agrees"
+      ]
+    }
+  ]
+}

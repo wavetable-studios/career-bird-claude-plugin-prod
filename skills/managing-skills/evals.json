@@ -1,0 +1,29 @@
+{
+  "skills": ["managing-skills"],
+  "scenarios": [
+    {
+      "query": "Find organization skills about communication and move them into the Collaboration subcategory.",
+      "expected_behavior": [
+        "Calls career-bird:filterSkills or career-bird:listSkillCategories",
+        "Calls career-bird:moveSkills once with every skill id",
+        "Does not call global catalog tools such as career-bird:filterGlobalSkills"
+      ]
+    },
+    {
+      "query": "Merge the duplicate storytelling skills.",
+      "expected_behavior": [
+        "Checks that the skills share a subcategory before merging",
+        "Asks for a survivor skill or a new name",
+        "Calls career-bird:mergeSkills and polls career-bird:getWorkflowStatuses"
+      ]
+    },
+    {
+      "query": "Split the Leadership category into People leadership and Executive leadership.",
+      "expected_behavior": [
+        "Uses career-bird:splitSkillCategory with both names",
+        "Asks before the split",
+        "Tells the user Leadership skills, not the internal Leadership type, when referring to skill types"
+      ]
+    }
+  ]
+}

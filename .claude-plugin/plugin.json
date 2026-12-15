@@ -1,0 +1,13 @@
+{
+  "name": "career-bird",
+  "displayName": "Career Bird",
+  "version": "0.3.1",
+  "description": "Connect Claude to Career Bird to manage employees, roles, skills, development plans, and learning.",
+  "author": {
+    "name": "Career Bird",
+    "url": "https://app.careerbird.ai"
+  },
+  "homepage": "https://app.careerbird.ai",
+  "repository": "https://github.com/wavetable-studios/career-bird-claude-plugin-prod",
+  "privacyPolicyUrl": "https://careerbird.ai/privacy-policy"
+}
