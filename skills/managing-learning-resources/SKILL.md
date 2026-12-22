@@ -35,7 +35,7 @@ Bookmark and progress (`NOT_STARTED`, `IN_PROGRESS`, `COMPLETED`) apply to your 
 
 ## Suggest and create
 
-Suggest to someone else. Managers suggest to a direct or indirect report. Organization admins suggest to anyone in the organization. You cannot suggest a resource to yourself. Suggesting the same resource again keeps the first suggestion.
+Suggest to someone else. Managers suggest to a direct or indirect report. Organization admins suggest to anyone in the organization. You cannot suggest a resource to yourself. The person can get a notification in Career Bird. Suggesting the same resource again keeps the first suggestion.
 
 Create a resource with a URL and who it belongs to: a skill, role, track, or family. Pass `name` and `description` to save it now. Omit `name` to let Career Bird fill in the details, then poll `career-bird:getWorkflowStatuses` until the workflow is `COMPLETED` or `FAILED`.
 

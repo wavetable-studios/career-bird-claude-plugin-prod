@@ -21,7 +21,7 @@
 
 ## Create and update
 
-`career-bird:createEmployees` takes `employees[]`: `firstName`, `lastName`, `email`, `title`, `roleId`, optional `departmentId` and `managerId`, `isAdmin`, `sendInvitation`.
+`career-bird:createEmployees` takes `employees[]`: `firstName`, `lastName`, `email`, `title`, `roleId`, optional `departmentId` and `managerId`, `isAdmin` (true grants organization admin access), `sendInvitation` (true emails an invitation).
 
 `career-bird:updateEmployee` updates one person. Omit fields that should stay the same. `roleId: null` clears the role.
 

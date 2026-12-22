@@ -8,7 +8,7 @@
     {
       "name": "career-bird",
       "source": "./",
-      "description": "Connect Claude to Career Bird to manage employees, roles, skills, development plans, and learning."
+      "description": "Connect Claude to Career Bird to view, create, change, and delete employee, role, skill, development plan, and learning records, email employee invitations, and change who has access."
     }
   ]
 }

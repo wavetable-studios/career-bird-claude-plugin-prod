@@ -1,8 +1,8 @@
 {
   "name": "career-bird",
   "displayName": "Career Bird",
-  "version": "0.3.1",
-  "description": "Connect Claude to Career Bird to manage employees, roles, skills, development plans, and learning.",
+  "version": "0.3.3",
+  "description": "Connect Claude to Career Bird to view, create, change, and delete employee, role, skill, development plan, and learning records, email employee invitations, and change who has access.",
   "author": {
     "name": "Career Bird",
     "url": "https://app.careerbird.ai"

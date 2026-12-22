@@ -7,7 +7,7 @@ description: Creates, updates, and deletes skills, categories, and subcategories
 
 Read `career-bird://session/access` first. Call only tools listed for this session. Use fully qualified names.
 
-These tools edit the customer's skill catalog. Do not call `career-bird:createGlobalSkillCategory`, `career-bird:mergeGlobalSkillCategories`, `career-bird:filterGlobalSkills`, or other Global catalog tools. Those edit the Career Bird global catalog and require a Career Bird admin.
+These tools edit the organization's own skill catalog.
 
 Say **Role-based skills**, **Core skills**, and **Leadership skills**. Do not say Technical or Competency.
 

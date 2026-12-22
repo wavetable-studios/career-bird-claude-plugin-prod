@@ -21,9 +21,9 @@ For how families, tracks, and roles fit together, follow `explore-job-architectu
 - List tracks -> `career-bird:filterJobTracks`
 - Fetch tracks -> `career-bird:getTracksByIds`
 - Create a track -> `career-bird:createAndGenerateJobTrack` (starts role generation)
-- Update or delete a track -> `career-bird:updateTrack`, `career-bird:deleteTrack`
+- Update or delete a track -> `career-bird:updateTrack`, `career-bird:deleteTrack` (ask before delete)
 - List families -> `career-bird:filterJobFamilies`
-- Fetch, create, update, delete a family -> `career-bird:getFamiliesByIds`, `career-bird:createJobFamily`, `career-bird:updateFamily`, `career-bird:deleteFamily`
+- Fetch, create, update, delete a family -> `career-bird:getFamiliesByIds`, `career-bird:createJobFamily`, `career-bird:updateFamily`, `career-bird:deleteFamily` (ask before delete)
 - Assign one reviewer -> `career-bird:assignRoleReviewers`
 - Auto-assign reviewers -> preview, then apply
 - Roles with no family -> the family checklist below

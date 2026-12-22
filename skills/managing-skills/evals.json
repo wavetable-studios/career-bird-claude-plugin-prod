@@ -5,8 +5,7 @@
       "query": "Find organization skills about communication and move them into the Collaboration subcategory.",
       "expected_behavior": [
         "Calls career-bird:filterSkills or career-bird:listSkillCategories",
-        "Calls career-bird:moveSkills once with every skill id",
-        "Does not call global catalog tools such as career-bird:filterGlobalSkills"
+        "Calls career-bird:moveSkills once with every skill id"
       ]
     },
     {

@@ -71,4 +71,4 @@ Rollout progress:
 - [ ] career-bird:rollOutGroupDevelopmentPlan
 ```
 
-Do not create the plan again when assignment fails. Do not roll out until the user agrees. Roll out copies the plan and its cards onto each assigned person and runs once. People added after roll out receive a copy. Managers assign direct and indirect reports. Organization admins can assign anyone, or the whole organization with `includeEntireOrganization: true`.
+Do not create the plan again when assignment fails. Do not roll out until the user agrees. Roll out copies the plan and its cards onto each assigned person, can notify them in Career Bird, and runs once. Deleting the group plan or removing a person after roll out also deletes their copy. People added after roll out receive a copy. Managers assign direct and indirect reports. Organization admins can assign anyone, or the whole organization with `includeEntireOrganization: true`.
