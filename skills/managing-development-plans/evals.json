@@ -24,6 +24,21 @@
         "Does not call career-bird:createDevelopmentPlanGoal",
         "Tells the user that goals are not part of this organization's Career Bird plan"
       ]
+    },
+    {
+      "query": "Which goals are waiting for me to confirm?",
+      "expected_behavior": [
+        "Calls career-bird:listDevelopmentPlanGoals with scope reports and status READY_FOR_REVIEW",
+        "Says that a confirmation cannot be undone",
+        "Calls career-bird:setDevelopmentPlanGoalStatus only for goals the user confirms"
+      ]
+    },
+    {
+      "query": "Get me ready for my one-on-one with Priya.",
+      "expected_behavior": [
+        "Calls career-bird:getEmployeeDevelopmentHistory with Priya's profile id",
+        "Sums up progress, overdue cards, and goals waiting for review"
+      ]
     }
   ]
 }

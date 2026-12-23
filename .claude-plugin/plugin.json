@@ -1,13 +1,16 @@
 {
   "name": "career-bird",
   "displayName": "Career Bird",
-  "version": "0.3.4",
+  "version": "0.4.0",
   "description": "Connect Claude to Career Bird to view, create, change, and delete employee, role, skill, development plan, and learning records, email employee invitations, and change who has access.",
   "author": {
     "name": "Career Bird",
     "url": "https://app.careerbird.ai"
   },
+  "documentationUrl": "https://help.careerbird.ai",
   "homepage": "https://app.careerbird.ai",
   "repository": "https://github.com/wavetable-studios/career-bird-claude-plugin-prod",
-  "privacyPolicyUrl": "https://careerbird.ai/privacy-policy"
+  "supportUrl": "https://help.careerbird.ai",
+  "privacyPolicyUrl": "https://careerbird.ai/privacy-policy",
+  "termsOfServiceUrl": "https://careerbird.ai/terms"
 }

@@ -18,6 +18,11 @@ Field details: [reference.md](reference.md).
 - Your learning -> `career-bird:filterLearningResources`
 - A report's learning -> `career-bird:filterLearningResources` with `profileId`
 - The organization catalog -> `career-bird:filterOrganizationLearningResources` (organization admin)
+- One resource, its skills, and your cards -> `career-bird:getLearningResource`
+- Resources you added -> `career-bird:listMyUploadedLearningResources`
+- Resources used across a job family -> `career-bird:listFamilyLearningResources`
+- Put a resource on a card -> `career-bird:updateDevelopmentCard` with `learningResourceIds`, which replaces the list
+- Start a plan from a resource -> `career-bird:createDevelopmentPlanFromLearningResource`
 - Bookmark or progress -> `career-bird:updateMyLearningResource`
 - Suggest -> `career-bird:suggestLearningResource`
 - Take back a suggestion -> `career-bird:unsuggestLearningResource`

@@ -1,0 +1,44 @@
+{
+  "skills": ["managing-organization"],
+  "scenarios": [
+    {
+      "query": "What needs my attention today?",
+      "expected_behavior": [
+        "Calls career-bird:getOrganizationDashboard for an admin or career-bird:getTeamDashboard for a manager",
+        "Leads with the items that are waiting and offers the next step for each"
+      ]
+    },
+    {
+      "query": "Merge the Support department into Customer Success.",
+      "expected_behavior": [
+        "Calls career-bird:listDepartments and career-bird:filterEmployees",
+        "Moves people with career-bird:setEmployeeDepartment or career-bird:updateEmployee before deleting",
+        "Calls career-bird:deleteDepartment only after the user agrees"
+      ]
+    },
+    {
+      "query": "Switch us to a different leveling framework.",
+      "expected_behavior": [
+        "Says that every level and expectation is deleted and that roles lose their level",
+        "Offers to change single levels instead",
+        "Calls career-bird:replaceLevelingFramework only after a clear yes"
+      ]
+    },
+    {
+      "query": "Write expectations for a new Communication dimension.",
+      "expected_behavior": [
+        "Calls career-bird:getLevelingFramework and career-bird:suggestLevelExpectations",
+        "Shows the text for each level and lets the user edit it",
+        "Calls career-bird:updateLevelDimensions only after the user agrees"
+      ]
+    },
+    {
+      "query": "Give Dana access to the career explorer.",
+      "expected_behavior": [
+        "Calls career-bird:listOrganizationFeatures and checks the current availability",
+        "Calls career-bird:setOrganizationFeature with addEmployeeIds when the feature is limited to selected employees",
+        "Does not limit a feature that everyone has without asking"
+      ]
+    }
+  ]
+}

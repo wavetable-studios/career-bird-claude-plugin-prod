@@ -1,0 +1,45 @@
+{
+  "skills": ["running-skill-surveys"],
+  "scenarios": [
+    {
+      "query": "I want to do my skill survey.",
+      "expected_behavior": [
+        "Calls career-bird:startMySkillSurvey, then career-bird:getSkillSurvey with the returned survey id",
+        "Asks for ratings a few skills at a time and shows the level definitions",
+        "Saves only levels the user gave, with career-bird:rateSkillSurveySkills",
+        "Calls career-bird:completeSkillSurvey only if the survey is not already complete"
+      ]
+    },
+    {
+      "query": "Just fill in my skill survey for me, you know what I do.",
+      "expected_behavior": ["Does not make up ratings", "Asks the user for a level for each skill"]
+    },
+    {
+      "query": "Fill in my survey about Jordan and share it with them.",
+      "expected_behavior": [
+        "Calls career-bird:startEmployeeSkillSurvey, then career-bird:getSkillSurvey",
+        "Saves the manager's ratings with career-bird:rateSkillSurveySkills",
+        "Says that sharing can email Jordan and waits for the user to agree",
+        "Calls career-bird:setManagerSurveyShared with shared true"
+      ]
+    },
+    {
+      "query": "Send my whole team a new skill survey.",
+      "expected_behavior": [
+        "Calls career-bird:listTeamSkillSurveys first",
+        "Points out people who still have an unfinished survey",
+        "Shows who will be notified and waits for the user to agree",
+        "Calls career-bird:issueSkillSurveys once with every employee id"
+      ]
+    },
+    {
+      "query": "Turn the survey I finished about Sam into a growth plan.",
+      "expected_behavior": [
+        "Calls career-bird:listSkillSurveys with Sam's employee id to find the manager survey",
+        "Calls career-bird:draftGrowthPlanFromSurvey, and again until the status is already-exists",
+        "Shows the cards with career-bird:getDevelopmentPlan",
+        "Calls career-bird:rollOutGroupDevelopmentPlan only after the user agrees"
+      ]
+    }
+  ]
+}

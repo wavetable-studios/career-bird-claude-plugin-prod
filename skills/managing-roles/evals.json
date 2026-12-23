@@ -48,6 +48,22 @@
         "Polls career-bird:getWorkflowStatuses until the workflow completes",
         "Shows suggestions and calls career-bird:confirmRoleFamilyAssignments only after the user agrees"
       ]
+    },
+    {
+      "query": "Raise the required level of SQL to Advanced on the Data Analyst role.",
+      "expected_behavior": [
+        "Calls career-bird:getRoleDetails and checks for an open draft",
+        "Calls career-bird:updateRoleSkills with the skill id and ADVANCED",
+        "Shows the draft and asks before publishing or submitting it"
+      ]
+    },
+    {
+      "query": "Swap the Senior Designer on the design track for the Senior Product Designer role.",
+      "expected_behavior": [
+        "Calls career-bird:getTrackMatrix",
+        "Calls career-bird:changeTrackRoles with a switch change",
+        "Does not delete the role that left the track"
+      ]
     }
   ]
 }

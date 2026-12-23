@@ -23,6 +23,30 @@
         "Asks before the split",
         "Tells the user Leadership skills, not the internal Leadership type, when referring to skill types"
       ]
+    },
+    {
+      "query": "Rewrite the Expert definition of Negotiation.",
+      "expected_behavior": [
+        "Calls career-bird:getSkillDetails and checks for unpublished changes",
+        "Calls career-bird:updateSkill with only expertLevelDefinition",
+        "Says how many roles use the skill and asks before career-bird:publishSkillDraft"
+      ]
+    },
+    {
+      "query": "Everyone at senior level and up should be Advanced in Coaching.",
+      "expected_behavior": [
+        "Calls career-bird:getCompetencyModel and career-bird:filterSkills",
+        "Shows the level for each job level and says the change is live right away",
+        "Calls career-bird:updateCompetencyModel only after the user agrees"
+      ]
+    },
+    {
+      "query": "Go through the emerging skills with me.",
+      "expected_behavior": [
+        "Calls career-bird:listEmergingSkills and shows why each surfaced",
+        "Calls career-bird:placeEmergingSkills with a destination the user chose",
+        "Calls career-bird:declineEmergingSkills only for skills the user turned down"
+      ]
     }
   ]
 }

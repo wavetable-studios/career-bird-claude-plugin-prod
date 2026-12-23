@@ -1,0 +1,38 @@
+{
+  "skills": ["managing-role-content"],
+  "scenarios": [
+    {
+      "query": "Create a job posting for the Staff Engineer role in Chicago.",
+      "expected_behavior": [
+        "Calls career-bird:filterJobs to find the role and career-bird:listJobPostings to check for an existing posting",
+        "Calls career-bird:createJobPostings with the location",
+        "Shows the posting before publishing",
+        "Says that publishing does not send it to a job board"
+      ]
+    },
+    {
+      "query": "Fill in the missing physical requirements for all warehouse roles.",
+      "expected_behavior": [
+        "Calls career-bird:listRolesMissingRequirements with filters and says how many roles will change",
+        "Calls career-bird:fillMissingRequirements with the same filters only after the user agrees",
+        "Polls career-bird:getWorkflowStatuses, then shows career-bird:listRequirementDrafts",
+        "Calls career-bird:publishRequirementDrafts with at most 10 roles per call after the user agrees"
+      ]
+    },
+    {
+      "query": "Add an answer called Constantly to the physical requirements table.",
+      "expected_behavior": [
+        "Calls career-bird:listRequirementTables first",
+        "Calls career-bird:updateRequirementTable with every existing option and its id, plus the new option without an id"
+      ]
+    },
+    {
+      "query": "The job description we uploaded for Accountant has the wrong salary. Fix it.",
+      "expected_behavior": [
+        "Calls career-bird:getUploadedJobDescription",
+        "Calls career-bird:updateUploadedJobDescription with only the salary fields",
+        "Does not call career-bird:reprocessUploadedJobDescription"
+      ]
+    }
+  ]
+}

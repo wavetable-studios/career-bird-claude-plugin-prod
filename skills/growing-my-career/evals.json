@@ -1,0 +1,47 @@
+{
+  "skills": ["growing-my-career"],
+  "scenarios": [
+    {
+      "query": "What should I work on next?",
+      "expected_behavior": [
+        "Calls career-bird:getMyGrowthProfile and career-bird:listDevelopmentCards",
+        "Offers the self survey when ratings are missing",
+        "Suggests next steps from the user's own gaps, cards, and invitations"
+      ]
+    },
+    {
+      "query": "What roles could I grow into, and how far off am I?",
+      "expected_behavior": [
+        "Calls career-bird:exploreCareerRoles without arguments, then with one job family or department",
+        "Calls career-bird:compareMyRole for the roles the user is interested in",
+        "Explains missing skills and higher required levels",
+        "Calls career-bird:updateMyGrowthProfile with targetRoleId only when the user chooses a role"
+      ]
+    },
+    {
+      "query": "Write me a plan to get to my target role.",
+      "expected_behavior": [
+        "Checks targetRole and hasTargetRolePlan with career-bird:getMyGrowthProfile",
+        "Says the new plan replaces the active plan and waits for the user to agree",
+        "Calls career-bird:generateGrowthPlan once with basis targetRole",
+        "Polls career-bird:getMyGrowthProfile and then shows the plan"
+      ]
+    },
+    {
+      "query": "Help me make a card for stakeholder communication, and find me a mentor.",
+      "expected_behavior": [
+        "Calls career-bird:draftDevelopmentCard and career-bird:suggestMentors with the catalog skill id",
+        "Shows the draft and names the person who would be invited",
+        "Calls career-bird:createDevelopmentCard only after the user agrees"
+      ]
+    },
+    {
+      "query": "Accept the card invitation from Lee.",
+      "expected_behavior": [
+        "Calls career-bird:listDevelopmentCardInvitations",
+        "Asks which skills the card is for when the role is assignee, using growthProfileSkillId values",
+        "Calls career-bird:respondToDevelopmentCardInvitation with accept true"
+      ]
+    }
+  ]
+}

@@ -24,6 +24,22 @@
         "Asks before deactivating",
         "Calls career-bird:deactivateEmployees with both ids in one call"
       ]
+    },
+    {
+      "query": "Import these 40 people from my spreadsheet.",
+      "expected_behavior": [
+        "Shows the rows and waits for the user to agree",
+        "Calls career-bird:startDataImport and polls career-bird:getDataImport",
+        "Asks the user about waiting records before career-bird:submitDataImportDecisions",
+        "Says that nobody was invited"
+      ]
+    },
+    {
+      "query": "Make every Account Executive use the new AE role.",
+      "expected_behavior": [
+        "Calls career-bird:listEmployeesByTitle and shows who changes",
+        "Calls career-bird:assignRoleByTitle only after the user agrees"
+      ]
     }
   ]
 }
