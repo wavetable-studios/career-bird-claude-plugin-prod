@@ -75,7 +75,8 @@ The plugin has no tool that restores a deleted record.
 These replace the current values.
 
 - People: `updateEmployee`, `setEmployeeDepartment`.
-- Roles, tracks, and job families: `updateRole`, `updateTrack`, `updateFamily`, `assignRoleReviewers`,
+- Roles, tracks, and job families: `updateRole`, `submitRolesForApproval`, `approveRoles`,
+  `publishRoles`, `updateTrack`, `updateFamily`, `assignRoleReviewers`,
   `applyRoleReviewerAssignments`.
 - Skills: `updateSkill`, `updateSkillCategory`, `updateSkillSubCategory`, `moveSkills`,
   `moveSkillSubCategory`.
@@ -91,6 +92,8 @@ These replace the current values.
 
 - Roles, skills, and learning resources you create or edit are stored in your organization's Career
   Bird account, where other people with access can see them.
+- `approveRoles` and `publishRoles` make a role draft the current version other people in your
+  organization see.
 - `rollOutGroupDevelopmentPlan` copies a plan and its cards to every person assigned to it.
 - No tool posts to social media or a public website.
 
@@ -103,7 +106,7 @@ No tool makes a payment, buys anything, or changes your billing.
 - Keep the default read access if you only want Claude to look things up. The server then does not
   offer any tool that changes data.
 - The skills tell Claude to ask you before it deletes, merges, deactivates, sends an invitation,
-  grants admin access, or rolls out a plan.
+  grants admin access, rolls out a plan, approves a role, or publishes a role.
 - Each tool is labeled as read-only or destructive, so Claude can ask for your permission first.
 
 ## Example prompts
@@ -111,14 +114,15 @@ No tool makes a payment, buys anything, or changes your billing.
 - "Show me everyone in Finance who reports to Priya, including indirect reports."
 - "Find duplicate skills in our catalog and suggest which ones to merge."
 - "Draft a development plan for Jordan that starts in January, and show it to me before you save it."
+- "Show me roles waiting for approval, and approve the ones I confirm."
 
 ## Skills
 
 - `/career-bird:use-career-bird` calls the Career Bird tools listed for this session.
 - `/career-bird:managing-employees` creates, updates, and deactivates employees, emails invitations, and
   can grant admin access to a new employee.
-- `/career-bird:managing-roles` creates, updates, and deletes roles, tracks, and families, and assigns
-  reviewers.
+- `/career-bird:managing-roles` creates, updates, submits, approves, publishes, and deletes roles,
+  tracks, and families, and assigns reviewers.
 - `/career-bird:managing-skills` creates, updates, deletes, merges, and splits skills and categories in
   the organization skill catalog.
 - `/career-bird:managing-development-plans` creates, updates, and deletes development plans, cards,

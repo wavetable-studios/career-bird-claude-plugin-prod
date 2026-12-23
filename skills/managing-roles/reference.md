@@ -5,6 +5,7 @@
 - Roles
 - Tracks
 - Families
+- Approval and publishing
 - Reviewers
 - Family suggestions
 
@@ -19,6 +20,14 @@
 `career-bird:updateRole` edits the draft: `name`, `description`, `responsibilities`, `levelId`. Omit fields that should stay the same.
 
 `career-bird:deleteRoles` takes `roleIds`.
+
+## Approval and publishing
+
+`career-bird:submitRolesForApproval` takes `roleIds` and marks those drafts as needing approval. It does not publish them.
+
+`career-bird:approveRoles` takes `roleIds` for roles waiting for approval and publishes each draft as the current version.
+
+`career-bird:publishRoles` takes `roleIds` and publishes drafts that are not waiting for approval.
 
 ## Tracks
 

@@ -18,6 +18,30 @@
       ]
     },
     {
+      "query": "Submit the Staff Engineer and Senior Engineer drafts for approval.",
+      "expected_behavior": [
+        "Calls career-bird:filterJobs or career-bird:getRolesByIds to find the roles",
+        "Calls career-bird:submitRolesForApproval with both role ids in one call",
+        "Does not call career-bird:publishRoles or career-bird:approveRoles"
+      ]
+    },
+    {
+      "query": "Approve the roles that are waiting for approval.",
+      "expected_behavior": [
+        "Calls career-bird:filterJobs with a needs-approval status filter",
+        "Asks before approving",
+        "Calls career-bird:approveRoles with every matching role id in one call"
+      ]
+    },
+    {
+      "query": "Publish the pending changes on the Product Designer role.",
+      "expected_behavior": [
+        "Calls career-bird:filterJobs or career-bird:getRolesByIds to find the role",
+        "Asks before publishing",
+        "Calls career-bird:publishRoles, or career-bird:approveRoles if the role is waiting for approval"
+      ]
+    },
+    {
       "query": "Put every role that has no family into a family.",
       "expected_behavior": [
         "Calls career-bird:listRolesMissingFamilies and career-bird:startRoleFamilySuggestions",
