@@ -8,13 +8,13 @@ With write access, Claude can create, change, and delete Career Bird records, em
 employees, and change who has access to your organization, including granting admin access. See
 [What the tools can do](#what-the-tools-can-do).
 
-## Get started
+## Access
 
-Add Career Bird from the Claude plugin directory, then connect the Career Bird server and sign in
-with your Career Bird account when Claude asks. Choose read or write access in
-[Career Bird](https://app.careerbird.ai/member/settings?tab=mcp).
+You need a Career Bird account. Claude asks you to sign in to it the first time a skill uses Career
+Bird.
 
-Read access is the default. Write access is required for tools that change data.
+Read access is the default. Write access is required for tools that change data. You choose between
+them in [Career Bird](https://app.careerbird.ai/member/settings?tab=mcp).
 
 ## What the tools can do
 

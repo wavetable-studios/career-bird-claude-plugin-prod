@@ -18,10 +18,10 @@
       ]
     },
     {
-      "query": "Turn off the Udemy provider and block example.com so employees stop seeing those courses.",
+      "query": "Turn off the Udemy provider and block the Example Courses website so employees stop seeing those courses.",
       "expected_behavior": [
         "Uses career-bird:listLearningProviders and career-bird:setLearningProviderEnabled with enabled false",
-        "Uses career-bird:addBlockedLearningDomain for example.com",
+        "Uses career-bird:addBlockedLearningDomain for the domain the user confirms",
         "Asks before disabling the provider and before blocking the domain"
       ]
     }

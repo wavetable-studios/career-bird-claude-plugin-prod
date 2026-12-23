@@ -40,6 +40,6 @@ Without `name`, the result includes `workflowId`. Poll `career-bird:getWorkflowS
 
 `career-bird:listBlockedLearningDomains` takes no arguments.
 
-`career-bird:addBlockedLearningDomain` takes `domain`, such as `example.com`.
+`career-bird:addBlockedLearningDomain` takes `domain`, a hostname without a protocol or path.
 
 `career-bird:removeBlockedLearningDomain` takes `domainId` from the list.
